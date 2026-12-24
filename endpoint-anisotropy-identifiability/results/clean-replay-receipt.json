@@ -1,0 +1,14 @@
+{
+  "group": "mms2-2018-06-22",
+  "records": 62,
+  "aux_path_feasibility": {
+    ".recovery54/aux-first/mms2_fpi_fast_l2_dis-moms_20180622140000_v3.4.0.cdf.json": "8480121991420b3c36be99eafd17fd00efaf8296fbe8c73bf5e2a6f58c77de97",
+    ".recovery54/feasible-first/mms2_fpi_fast_l2_dis-moms_20180622140000_v3.4.0.cdf.json": "9474aee9cca86efcc5eb1e5d3ba1e37c1ebf78d9599deec6c269725af25a61b4",
+    ".recovery54/path-first/mms2_fpi_fast_l2_dis-moms_20180622140000_v3.4.0.cdf.json": "975cc666f956f4aac0fd6ced57cbdb5032e7a1c60310573c3af0659842cfd3a2"
+  },
+  "fractional": {
+    "mms2_fpi_fast_l2_dis-moms_20180622140000_v3.4.0.cdf.json": "99d77eca4b40ca96218c3116633429f66c8b677edebb2ef7efb43c0e118f3fc4"
+  },
+  "certificate_audit": "97fbaa17c8f4aaccd4d9a689d6fb971f4e4b6b3c41fd1b3bfd97843aef4bf50c",
+  "status": "clean packaged replay completed and output hashes matched"
+}

@@ -1,0 +1,176 @@
+\documentclass[11pt]{article}
+\usepackage[margin=.9in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\A}{\mathcal A}
+\newcommand{\R}{\mathbb R}
+\newcommand{\TotalRows}{3,897}
+\newcommand{\Accepted}{3,841}
+\newcommand{\Both}{3,031}
+\newcommand{\Forced}{810}
+\newcommand{\Parallel}{304}
+\newcommand{\Perpendicular}{506}
+\newcommand{\Gated}{56}
+\newcommand{\AuxRows}{3,841}
+\newcommand{\ForcedMeanMatch}{810}
+\newcommand{\ForcedOfficialMatch}{810}
+\newcommand{\Feasible}{3,835}
+\newcommand{\ZeroEndpoint}{6}
+\newcommand{\Repair}{1}
+\newcommand{\RepairMax}{$1.09\times10^{-11}$}
+\newcommand{\OfficialFlips}{186}
+\newcommand{\MeanFlips}{186}
+\newcommand{\BasisChanges}{10}
+\newcommand{\AngleMax}{0.490}
+\newcommand{\Segments}{280,393}
+\newcommand{\PathFlips}{123}
+\newcommand{\PathOne}{6}
+\newcommand{\PathTwo}{0}
+\newcommand{\PathFive}{0}
+\newcommand{\NonflipZero}{3,509}
+\newcommand{\NonflipOne}{2,990}
+\newcommand{\NonflipTwo}{2,495}
+\newcommand{\NonflipFive}{1,477}
+\newcommand{\PressureError}{$4.49\times10^{-6}$}
+\newcommand{\DensityError}{$2.29\times10^{-6}$ (relative)}
+\newcommand{\VelocityError}{$5.48\times10^{-4}$}
+\newcommand{\DraftNotice}{}
+\newcommand{\FractionalResults}{The two exact replays cover all 3,841 accepted rows in both field bases. The 186 opposite-sign official endpoints each have exactly one interior crossing, and none of the remaining rows has two interior crossings. The fraction of the endpoint that must be removed to reach the crossing ranges from 0.404\% to 99.08\%, with median 60.93\% (5th and 95th percentiles 5.91\% and 94.70\%). The recorded-mean basis also has 186 crossings and no double crossings, with median 61.53\%. Every observed flip in either basis lies in the model's two-sided class. These thresholds describe the numerical extrapolation only; the true uncertainty in its weight is not known.}
+\title{Certified Identifiability of Ion Pressure Anisotropy under FPI Upper-Endpoint Removal in Earth's Magnetotail}
+\author{Maximilien Laval-Mullen (project lead)\\AI-assisted mathematical research and data analysis}
+\date{December 2026}
+\begin{document}\maketitle
+\begin{abstract}
+Pressure anisotropy is an important observational input to kinetic descriptions of magnetotail plasmas. However, an integrated ion pressure tensor does not by itself specify the tensor contributed by a numerical energy-extrapolation interval. We formulate the question of identifying the retained anisotropy sign from the total density, bulk velocity, pressure tensor and endpoint density as a constrained moment problem. Exact feasible decompositions certify sign ambiguity, while analytic and quadratic-dual inequalities certify a forced sign without assuming that component bulk velocities coincide. In a frozen non-pilot set of \TotalRows{} MMS fast ion-moment records, \Accepted{} pass the gates; \Both{} support both signs under the idealized moment model and \Forced{} have a certified unique sign. Independent reconstruction of the official auxiliary integrands validates those forced classifications, and exact segment tests quantify sensitivity to the recorded magnetic-field trajectory. We also obtain the complete fractional-endpoint sign-transition curve from a quadratic polynomial. These results concern the published numerical extrapolation, not the physical pressure of unmeasured ions or the occurrence of a kinetic instability. \DraftNotice
+\end{abstract}
+\section{Motivation}
+Coppi, Laval and Pellat's pioneering kinetic treatment of geomagnetic-tail dynamics \cite{coppi} placed collisionless distribution functions rather than a purely fluid closure at the center of the problem. Modern four-spacecraft observations provide valuable tensor moments of those distributions. The importance of high-energy ion populations for actual magnetotail anisotropy has been demonstrated using multiple instruments and missions \cite{shi,meso}. The present question is narrower and computational: when an observer has an integrated Fast Plasma Investigation (FPI) Dual Ion Spectrometer (DIS) moment product, what can the observer infer about the \emph{sign} of ion anisotropy after removing the high-$U$ extrapolation interval of the integrator, before access to the energy-resolved integrands?
+
+This distinction is necessary because extrapolating a numerical moment to an endpoint and measuring a separate suprathermal population are not the same operation. We use the public MMS auxiliary data to falsify or validate the numerical inference, not to infer the missing physical distribution or an onset threshold. In particular, we do not use flagged pressure as a measurement, add energetic-detector pressure to overlapping FPI support, or classify a tearing mode from the anisotropy sign alone.
+\section{Moment model and identifiability}
+Use number density $n>0$, bulk velocity $V\in\R^3$, symmetric central pressure $P\succeq0$, nonzero direction $e$, and $K=m_p10^{21}$ for density in cm$^{-3}$, velocity in km s$^{-1}$ and pressure in nPa. Let $h$ be the reported upper-endpoint density, $m=n-h>0$, and $v>0$ the effective top-channel speed estimated from the nominal top energy and spacecraft potential. The model assumes a shell of radius $v$ for the endpoint and a ball of radius $v$ for the retained distribution. It is an idealized degree-two moment model, not an assertion about the actual high-energy tail. The directional functional is
+\[
+ \A(P;e)=\frac{3e^TPe/(e^Te)-\tr P}{2},
+\]
+which equals $P_\parallel-P_\perp$ with the perpendicular pressure averaged over the two transverse directions. Positive and negative signs refer to this difference, even if the tensor is agyrotropic.
+
+\begin{theorem}[Exact feasibility of second moments on a sphere or ball]
+For a probability distribution in $\R^3$ with mean $u$ and raw second-moment matrix $M$, a realization on $|x|=v$ exists if and only if $M-uu^T\succeq0$ and $\tr M=v^2$. For support $|x|\le v$, replace equality by $\tr M\le v^2$.
+\end{theorem}
+\begin{proof}
+Necessity follows from covariance positivity and the support constraint. For sufficiency, consider the compact convex set of positive semidefinite block matrices $Y=\begin{pmatrix}1&u^T\\u&M\end{pmatrix}$ satisfying the trace constraint. Every extreme point has rank one: if rank $r\ge2$, write $Y=ZZ^T$ with $Z$ of full column rank. A nonzero symmetric $r$-by-$r$ perturbation $D$ can satisfy the two homogeneous linear constraints on $ZDZ^T$, since $r(r+1)/2>2$. For sufficiently small positive $\epsilon$, both $Z(I\pm\epsilon D)Z^T$ are feasible and distinct, contradicting extremality. This also applies if the trace inequality is inactive by preserving its value. This is the two-constraint case of the standard rank bound \cite{pataki}. The rank-one matrix with top-left entry one corresponds to a point $x$ on the sphere or in the ball. A finite convex combination of such extreme points realizes $Y$.
+\end{proof}
+For $h>0$, write the shell bulk velocity as $V+w$ and the retained one as $V-hw/m$; let $S$ and $R$ be their central pressure tensors, respectively. Total central pressure and feasibility are equivalent to
+\begin{align}
+ P&=R+S+K\alpha ww^T,\qquad \alpha=nh/m,\label{decomp}\\
+ R,S&\succeq0,\qquad \tr S=Kh(v^2-|V+w|^2),\nonumber\\
+ \tr R&\le Km(v^2-|V-hw/m|^2).\nonumber
+\end{align}
+The case $h=0$ has $R=P$ if its retained support is feasible. Equation \eqref{decomp} is an exact characterization under the stated shell/ball assumptions, including the ordinarily omitted mean-shift term. It separates the observational sign question from the physical kinetic problem.
+
+\subsection{Two-sided witnesses}
+For $w=0$, let $s=Kh(v^2-|V|^2)$ and $T=\tr P$. When $0\le s\le T$ and $T-s\le Km(v^2-|V|^2)$, the proportional split is feasible. Set $Z=Pe e^TP/(e^TPe)$ when $e^TPe>0$ and $Y=P-Z$. Both are PSD, $Ye=0$. Allocate shell trace first to $Y$ and then to $Z$ or in the reverse order, scaling each PSD summand only between zero and one. These two explicit decompositions have the same measured total moments. Opposite strict signs of $\A(R;e)$ prove nonidentifiability. We also use convex blends of the proportional shell with parallel and perpendicular trace-$s$ templates, and, for remaining cases, rational $w$ with exact PSD and support checks in \eqref{decomp}. All reported witness signs are checked with rational arithmetic; failure of a witness is not evidence that the sign is determined.
+
+\subsection{Outer bounds for arbitrary component means}
+For an orthogonal projector $H$, let $D=P-R$ and $T_H=\tr(HP)$. Positivity implies $0\preceq D\preceq P$ and $K\alpha ww^T\preceq P$. Using the shell constraint,
+\[
+ \tr(HD)\le Kh\big[v^2-|HV|^2+2\sqrt{(HV)^TP(HV)/(K\alpha)}\big]+(h/n)T_H.
+\]
+Indeed expansion of the shell raw second moment gives the linear cross term $-2Kh(HV)\cdot w$ and the nonnegative quadratic term $Kh^2|Hw|^2/m$; each is bounded by the PSD rank-one constraint. Intersect the upper bound with $T_H$ and the bound for $H=I$. For perpendicular projection one may further replace $(HV)^TP(HV)$ by $|HV|^2T_H$. With $H_\parallel=ee^T/(e^Te)$ and $H_\perp=I-H_\parallel$, write the resulting bounds $d_\parallel,d_\perp$. Then
+\[
+ \A(P;e)-d_\parallel\le\A(R;e)\le\A(P;e)+d_\perp/2.
+\]
+Strict bounds of one sign certify the sign over all feasible means, not merely common means. Outward square-root bounds use exact integer arithmetic.
+
+To refine inconclusive cases, set $a=e\cdot V$, $L=v^2(e\cdot e)$, $b=e^TPe/K$ and let $p$ be the shell projected first moment. It lies in the intersection of
+\[
+ [-h\sqrt L,h\sqrt L],\quad [na-m\sqrt L,na+m\sqrt L],\quad [ha-\sqrt{bhm/n},ha+\sqrt{bhm/n}].
+\]
+The unnormalized projected removed pressure in units $K$ lies between
+\[
+ \max\!\left\{\frac{n(p-ha)^2}{hm},\ b-mL+\frac{(na-p)^2}{m}\right\}
+ \quad\text{and}\quad \min\!\left\{b,\ hL+\frac{(na-p)^2}{m}-na^2\right\}.
+\]
+These follow from nonnegative centered moments and the two support budgets. The lower bound is certified by minimizing any convex combination of the two quadratics over the widened interval; the upper bound uses the endpoint maximum. The projected interval multiplied by $K/(e^Te)$ bounds $\tr(H_\parallel D)$, say in $[d_l,d_h]$. To bound total removed trace, write $u=V+w$ and $r_0=\sqrt{\lambda_{\max}(P)/(K\alpha)}$. Then $|w|\le r_0$ and
+\[
+ \tr D=K\left(hv^2-n|V|^2+\frac{h^2}{m}\left|\frac nh V-u\right|^2\right).
+\]
+Use $\max(0,n|V|/h-v)\le|nV/h-u|\le\min(v+n|V|/h,r_0+m|V|/h)$. Intersect the resulting trace interval $[t_l,t_h]$ with $[0,T]$ and the earlier Cauchy bound. Round every square root outward, with a rational PSD bisection upper bracket for $\lambda_{\max}(P)$. Since $0\le\tr(H_\perp D)\le T-\tr(H_\parallel P)$, sharpen $d_l$ by $t_l-(T-\tr(H_\parallel P))$ and $d_h$ by $t_h$. The final bounds are
+\begin{align*}
+ \A(R;e)&\ge\A(P;e)-d_h+\tfrac12\max(0,t_l-d_h),\\
+ \A(R;e)&\le\A(P;e)-d_l+\tfrac12\min(T-\tr(H_\parallel P),t_h-d_l).
+\end{align*}
+
+In the final refinement, use $x=w/v$, $V_0=V/v$, $a_0=Khv^2/T$, $d_0=K\alpha v^2/T$, $s=a_0(1-|V_0+x|^2)$, $D_a=d_0x^T(H_\parallel-H_\perp/2)x$. If $A=\A(P;e)/T$, the normalized objectives $\pm\A(R;e)/T$ have upper bounds $A-D_a+s/2$ and $-A+D_a+s$. Additional bounds use $\tr(H_\parallel D)\le\tr(H_\parallel P)$ and the corresponding perpendicular inequality. For positive definite $P$, the necessary constraints on $x$ are explicitly
+\[
+ K\alpha v^2 x^TP^{-1}x\le1,\quad |V_0+x|^2\le1,\quad
+ |V_0-hx/m|^2\le1,\quad s+d_0|x|^2\le1.
+\]
+The final inequality enforces nonnegative retained trace. For any nonnegative multipliers on those quadratic inequalities $g_i(x)\le0$, subtracting $\sum_i\lambda_i g_i(x)$ from a valid objective bound remains an upper bound. When the resulting quadratic is $c+2b^Tx-x^TNx$ with $N\succ0$, its maximum is $c+b^TN^{-1}b$. Numerical optimization proposes multipliers; exact rational PSD, determinant and inverse checks certify the bound. Existence is separately checked by a feasible split. All stored witnesses and forced certificates are independently audited using different exact arithmetic constructions. Of the 810 forced records, 741 are resolved by the original outer inequalities, 66 by projected refinement and three by the quadratic certificates.\par
+\section{Frozen observations and independent auxiliary reconstruction}
+The base events come from Hubbert's publicly available magnetotail catalog (Table A.1, pp.~178--196) \cite{hubbert}. Our earlier screen defined $\pm300$ s center windows and a common spin support; these are a selected scientific cohort, not a random sample of the magnetotail. We excluded all six pilot probe/day groups, kept the other seventeen (including zero-record groups) and counted each distinct DIS file and record index once. The public reproduction package preserves the input spin fields and pinned file hashes. The 4.5-second FPI L2 ion product \cite{pollock,cmad} is restricted to flag-zero records with valid positive density, temperature and tensor diagonals, small tensor symmetry residual, and compatible documented extrapolation settings. The earlier potential gate requires at least 130 samples and at least 90\% valid EDP quality samples; the directional gate uses flag-clean FGM interpolation, mean field at least 1 nT and coherence at least 0.95. All gates were frozen before the holdout sign classification. Multiple samples and probes on a given date are not independent events.
+
+The official same-version \texttt{dis-momsaux} files expose the normalized energy $U=E/(E+100\,\mathrm{eV})$ and the density, flux and pressure integrands in the instrument basis, as well as the actual magnetic-field unit vector, transform and spacecraft-potential mean. The mission algorithm \cite{cmad} adds a zero integrand at $U=1$ for high-energy extrapolation; the retained numerical integral omits the last trapezoid. For each pinned record, integrate each scalar component independently, using exact rational arithmetic on the rounded published values. Two implementations use interval and nodal-weight accumulation, respectively. Convert the second moment to a central tensor using the bulk velocity separately for each integral. On these tested files the numerical pressure integrands reproduce the published tensor when interpreted as uncentered second moments in nPa before subtracting $KFF^T/n$; the literal metadata units or omission of centering do not reproduce it. This is a documented numerical cross-check, not an assertion of an instrument calibration defect. The official transform array layout is established by reproducing both published GSE pressure and velocity, rather than assuming a matrix transpose. The resulting maximum relative full-pressure discrepancy is \PressureError{}; the maximum density and velocity discrepancies are \DensityError{} and \VelocityError{} km s$^{-1}$.
+
+For the exact feasibility of the rounded auxiliary decomposition, use its own effective endpoint radius squared, obtained from the endpoint raw second-moment trace divided by $Kh$. The actual normalized-grid energy and this moment-derived radius agree within $2.31\times10^{-5}$ relative; they need not be exactly identical because of published rounding and mass conventions. The moment-derived squared radius differs from the original potential-corrected squared speed by roughly $2.73$--$2.82\times10^{-5}$ relative. The official and prior potential means differ by at most 0.015 V on this cohort. If rounding leaves the shell covariance slightly non-PSD, transfer $\tau I$ from retained to shell covariance, preserving the total tensor and both component means. The moment theorem certifies feasibility when both resulting tensors are PSD and the retained support trace fits the resulting ball. Crucially $\A(R-\tau I;e)=\A(R;e)$ exactly; thus an isotropic repair cannot create a sign change. The correction is a mathematical consistency adjustment of rounded quantities, not a calibrated measurement error bar.
+\section{Sign classifications and exact field-path sensitivity}
+\begin{table}[htbp]
+\centering\small
+\caption{Frozen non-pilot groups. The unit is a distinct 4.5-second DIS record; rows are not independent events. Model categories are both signs, forced positive/negative, and gated records. The final column is the observed official-basis numerical endpoint flip.}
+\begin{tabular}{llrrrrrr}
+\toprule Probe & UTC date & Rows & Both & $+$ & $-$ & Gated & Flips \\\midrule
+mms2 & 2018-06-15 & 392 & 188 & 25 & 179 & 0 & 13 \\
+mms2 & 2018-06-16 & 256 & 209 & 0 & 18 & 29 & 21 \\
+mms2 & 2018-06-19 & 468 & 467 & 0 & 0 & 1 & 29 \\
+mms2 & 2018-06-22 & 62 & 62 & 0 & 0 & 0 & 6 \\
+mms2 & 2018-06-25 & 374 & 373 & 0 & 0 & 1 & 25 \\
+mms2 & 2018-06-26 & 47 & 47 & 0 & 0 & 0 & 1 \\
+mms2 & 2018-06-27 & 388 & 243 & 125 & 20 & 0 & 11 \\
+mms2 & 2018-07-06 & 0 & 0 & 0 & 0 & 0 & 0 \\
+mms2 & 2019-07-01 & 132 & 75 & 14 & 43 & 0 & 7 \\
+mms3 & 2018-06-15 & 398 & 226 & 10 & 162 & 0 & 6 \\
+mms3 & 2018-06-16 & 261 & 216 & 0 & 21 & 24 & 10 \\
+mms3 & 2018-06-19 & 480 & 479 & 0 & 0 & 1 & 39 \\
+mms3 & 2018-06-22 & 60 & 60 & 0 & 0 & 0 & 0 \\
+mms3 & 2018-06-26 & 52 & 52 & 0 & 0 & 0 & 1 \\
+mms3 & 2018-06-27 & 394 & 252 & 123 & 19 & 0 & 14 \\
+mms3 & 2018-07-06 & 0 & 0 & 0 & 0 & 0 & 0 \\
+mms3 & 2019-07-01 & 133 & 82 & 7 & 44 & 0 & 3 \\
+\midrule Total & & 3897 & 3031 & 304 & 506 & 56 & 186 \\\bottomrule
+\end{tabular}\label{tab:groups}
+\end{table}
+
+The frozen model has \Both{} exact two-sided cases, \Forced{} forced signs (\Parallel{} positive, \Perpendicular{} negative), and \Gated{} gated records. All accepted cases are resolved within the specified idealized model. The same-version auxiliary audit covers \AuxRows{} records; the forced sign agrees for \ForcedMeanMatch{} at the recorded field mean and \ForcedOfficialMatch{} at the official auxiliary field direction. All 186 direct flips in either direction basis belong to the two-sided class. The exact feasibility audit yields \Feasible{} nonzero-endpoint feasible decompositions and \ZeroEndpoint{} zero-endpoint cases, including one isotropic repair with maximum normalized shift \RepairMax{}. The independently reconstructed, repaired moments also give forced outer signs in 742 cases in the official basis and 741 in the recorded-mean basis; both sets agree with their direct endpoint deletion. These are evidence that the moment model is a useful diagnostic of the algorithmic endpoint, not that its idealized velocity distribution is the true plasma distribution.
+
+Direct endpoint removal changes sign in \OfficialFlips{} official-basis records and \MeanFlips{} recorded-mean-basis records; \BasisChanges{} sign pairs depend on the distinction between these directions. The maximum difference of their directions is \AngleMax{} degrees. The field itself varies over each measurement interval. We keep the two reconstructed tensors fixed (a directional stress test, not a time-resolved pressure measurement) and use the exact piecewise-linear interpolation of the rounded FGM vector. For sign $\sigma\in\{-1,1\}$ and normalized margin $\epsilon\ge0$, check
+\[
+ B^T\left[\sigma(3P-\tr(P)I)-\frac{2\epsilon}{3}\tr(P)I\right]B>0
+\]
+throughout each recorded segment. This is equivalent to $\sigma\A(P;B)>\epsilon\tr(P)/3$; for each segment it is a scalar quadratic in its interpolation parameter. We check the endpoint and interior vertex condition and independently the equivalent copositive two-variable condition. Over \Segments{} distinct row segments, \PathFlips{} of the direct official flips survive both entire trajectories at zero margin; \PathOne{} survive a strict 1\% margin in both tensors, \PathTwo{} at 2\%, and \PathFive{} at 5\%. For direct nonflips, corresponding counts are \NonflipZero{}, \NonflipOne{}, \NonflipTwo{}, and \NonflipFive{}. This diagnostic does not establish a physical temporal change in anisotropy or the magnitude of instrument pointing errors.
+\section{Fractional endpoint sensitivity}
+A binary deletion step may hide a fragile sign far from the full endpoint weight. Let $\lambda\in[0,1]$ be the retained fraction of the numerical upper trapezoid. With retained raw moments $(m,F_r,M_r)$ and endpoint raw moments $(h,F_h,M_h)$, the exact pressure is
+\[
+ P(\lambda)=M_r+\lambda M_h-\frac{K(F_r+\lambda F_h)(F_r+\lambda F_h)^T}{m+\lambda h}.
+\]
+For any fixed nonzero field direction, multiplication of its anisotropy by the positive density $m+\lambda h$ gives a quadratic polynomial. Thus every strict sign transition occurs at a root of a degree-two polynomial. Opposite endpoint signs imply exactly one interior crossing; equal nonzero endpoint signs can have two crossings only if the quadratic vertex lies in the interior with the opposite sign. We construct exact polynomial coefficients and verify them at independent rational nodes, bracket roots with rational intervals of width at most $2^{-45}$, and independently count roots using endpoint and vertex signs. This identifies the smallest numerical deletion fraction at which the sign changes, with no simulation or calibration assumption.
+
+\FractionalResults
+\section{Discussion and reproducibility}
+The novelty here is not the well-known importance of energetic ions \cite{shi,meso}, nor the general SDP rank theorem. It is a specific endpoint-sign inference problem posed using publicly reported FPI moments, exact inner/outer sign certificates including unequal component means, and a direct, independently pinned auxiliary validation with fractional and directional diagnostics. This makes the information discarded by the integrated moment product explicit. It also gives a conservative decision rule: when only integrated moments are available, use a certified sign if the interval is strict, identify nonuniqueness if two feasible opposite-sign decompositions exist, and abstain otherwise. Actual auxiliary integrands remove that particular numerical ambiguity when available. They do not measure distributions beyond the instrument's energy range, and confidence about an actual plasma instability requires the distribution function, higher moments, geometry, gradients and kinetic assumptions appropriate to the mechanism. In the spirit of Laval's kinetic work, the observational distinction between a model assumption and a measured distribution is the important result.
+
+The cohort is selected, clustered in time and spacecraft, and not a population survey. Positive and negative labels here cannot be equated to stability/instability, and no causal or statistical independence claim is made. Calibration, background correction, spacecraft potential, pressure evolution within an accumulation interval and species mixing remain additional scientific limitations. The strict field-path margins are sensitivity thresholds rather than error probabilities. All 280,393 row-specific path segments were checked for both tensors at four margins by two exact quadratic criteria (2,243,144 matrix--segment--margin checks per criterion). High-energy detector observations require independent energy-support and frame treatment; we did not combine them in the reported tensor.
+
+The accompanying public replay project includes source hashes, frozen public-derived selections, same-version NASA LASP CDF pins, exact archived model receipts, independent validators and reproducible summaries. No raw CDFs are redistributed. The code obtains data directly from the MMS Science Data Center; the two integration paths use exact rational arithmetic on the rounded values. Numerical searches are only certificate proposals. The work is independently checked computationally but has not been externally peer reviewed.
+\begin{thebibliography}{9}
+\bibitem{coppi} B. Coppi, G. Laval and R. Pellat, Dynamics of the Geomagnetic Tail, \emph{Physical Review Letters} 16, 1207 (1966), \url{https://doi.org/10.1103/PhysRevLett.16.1207}.
+\bibitem{shi} Shi et al., Ion Anisotropy in Earth's Magnetotail: Importance of High-Energy Ions, \emph{JGR Space Physics} (2026), \url{https://doi.org/10.1029/2026JA035223}.
+\bibitem{meso} Mesoscale Structure and Properties of the Terrestrial Magnetotail Plasma Sheet From the Magnetospheric Multiscale Mission, \emph{JGR Space Physics} (2023), \url{https://doi.org/10.1029/2023JA031358}.
+\bibitem{pataki} G. Pataki, On the Rank of Extreme Matrices in Semidefinite Programs and the Multiplicity of Optimal Eigenvalues, \emph{Mathematics of Operations Research} 23, 339--358 (1998), \url{https://doi.org/10.1287/moor.23.2.339}.
+\bibitem{hubbert} Hubbert, Distinguishing Electron-Only Flux Rope Erosion and Electron-Only Onset of Reconnection from Ion-Coupled Reconnection in Earth's Magnetotail, UCLA dissertation (2024), Table A.1, \url{https://escholarship.org/uc/item/5kk0p5dq}.
+\bibitem{pollock} C. Pollock et al., Fast Plasma Investigation for Magnetospheric Multiscale, \emph{Space Science Reviews} 199, 331--406 (2016), \url{https://doi.org/10.1007/s11214-016-0245-4}.
+\bibitem{cmad} NASA MMS Calibration and Measurement Algorithms Document, Fast Plasma Investigation, 30 April 2026, secs.~4.6.4--5, \url{https://doi.org/10.48322/VSHD-SV21}; FPI data guide, \url{https://lasp.colorado.edu/mms/sdc/public/datasets/fpi/}.
+\end{thebibliography}
+\end{document}

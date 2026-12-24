@@ -1,0 +1,198 @@
+[
+  {
+    "probe": "mms2",
+    "day": "2018-06-28",
+    "events": [
+      {
+        "event": "hubbert2024-077",
+        "pin": {
+          "file_name": "mms2_fpi_fast_l2_dis-moms_20180628160000_v3.4.0.cdf",
+          "file_size": 2187620,
+          "timetag": "2018-06-28T16:00:00",
+          "modified_date": "2023-04-06T01:12:15",
+          "sha256": "6f69b8210e0f8af13a2b62581bab59a0664551884a6452ea38dfbdd5c0775735",
+          "first_epoch": "2018-06-28T16:00:00.124280000",
+          "last_epoch": "2018-06-28T17:59:55.725626000"
+        },
+        "n_spins": 30,
+        "fgm_pin": {
+          "file_name": "mms2_fgm_srvy_l2_20180628_v5.144.0.cdf",
+          "file_size": 88426209,
+          "timetag": "2018-06-28T00:00:00",
+          "modified_date": "2018-07-29T11:27:22",
+          "sha256": "453104fffe4000a99dddda4d6be983ab1c0f050f328fd46b40c1aac00ecff6ce"
+        }
+      },
+      {
+        "event": "hubbert2024-080",
+        "pin": {
+          "file_name": "mms2_fpi_fast_l2_dis-moms_20180628220000_v3.4.0.cdf",
+          "file_size": 2200871,
+          "timetag": "2018-06-28T22:00:00",
+          "modified_date": "2023-04-06T01:27:35",
+          "sha256": "3d1337f0d2b0741e7c3af575eb8a8399067499466bd3b25b94bb7847b2813a31",
+          "first_epoch": "2018-06-28T22:00:00.426839000",
+          "last_epoch": "2018-06-28T23:59:56.026710000"
+        },
+        "n_spins": 29,
+        "fgm_pin": {
+          "file_name": "mms2_fgm_srvy_l2_20180628_v5.144.0.cdf",
+          "file_size": 88426209,
+          "timetag": "2018-06-28T00:00:00",
+          "modified_date": "2018-07-29T11:27:22",
+          "sha256": "453104fffe4000a99dddda4d6be983ab1c0f050f328fd46b40c1aac00ecff6ce"
+        }
+      }
+    ]
+  },
+  {
+    "probe": "mms2",
+    "day": "2018-06-29",
+    "events": [
+      {
+        "event": "hubbert2024-081",
+        "pin": {
+          "file_name": "mms2_fpi_fast_l2_dis-moms_20180629180000_v3.4.0.cdf",
+          "file_size": 2225800,
+          "timetag": "2018-06-29T18:00:00",
+          "modified_date": "2023-04-06T01:48:04",
+          "sha256": "82ef1ed1a53614b99321e014bf3e90a8a3f0890ea6aa327e6f6d030ea2ae0a63",
+          "first_epoch": "2018-06-29T18:00:02.561132000",
+          "last_epoch": "2018-06-29T19:59:58.159285000"
+        },
+        "n_spins": 30,
+        "fgm_pin": {
+          "file_name": "mms2_fgm_srvy_l2_20180629_v5.144.0.cdf",
+          "file_size": 67262032,
+          "timetag": "2018-06-29T00:00:00",
+          "modified_date": "2018-07-29T11:28:07",
+          "sha256": "492fb7bc3ce806227c82bbaf2eb37ee41ae1130d40498703057c9507f8107a64"
+        }
+      }
+    ]
+  },
+  {
+    "probe": "mms2",
+    "day": "2018-07-05",
+    "events": [
+      {
+        "event": "hubbert2024-084",
+        "pin": {
+          "file_name": "mms2_fpi_fast_l2_dis-moms_20180705200000_v3.4.0.cdf",
+          "file_size": 2203593,
+          "timetag": "2018-07-05T20:00:00",
+          "modified_date": "2023-10-14T01:31:18",
+          "sha256": "06ff69d6a21784537c153a08f85fc767c983c07508b042cb1aca1db818baa71c",
+          "first_epoch": "2018-07-05T20:00:02.257297000",
+          "last_epoch": "2018-07-05T21:59:57.857914000"
+        },
+        "n_spins": 29,
+        "fgm_pin": {
+          "file_name": "mms2_fgm_srvy_l2_20180705_v5.145.0.cdf",
+          "file_size": 72180301,
+          "timetag": "2018-07-05T00:00:00",
+          "modified_date": "2018-08-05T11:29:17",
+          "sha256": "e6547efa48c0d41e68cf0dfe629bb83cbe3022308f14081a2c949ce18952d80e"
+        }
+      }
+    ]
+  },
+  {
+    "probe": "mms3",
+    "day": "2018-06-28",
+    "events": [
+      {
+        "event": "hubbert2024-077",
+        "pin": {
+          "file_name": "mms3_fpi_fast_l2_dis-moms_20180628160000_v3.4.0.cdf",
+          "file_size": 2183562,
+          "timetag": "2018-06-28T16:00:00",
+          "modified_date": "2023-10-13T20:28:58",
+          "sha256": "39fc996b8ac761357e286d19df9699ebbb3923863f742555feba854c4c41659c",
+          "first_epoch": "2018-06-28T16:00:01.174103000",
+          "last_epoch": "2018-06-28T17:59:56.729462000"
+        },
+        "n_spins": 30,
+        "fgm_pin": {
+          "file_name": "mms3_fgm_srvy_l2_20180628_v5.144.0.cdf",
+          "file_size": 88284061,
+          "timetag": "2018-06-28T00:00:00",
+          "modified_date": "2018-07-29T11:33:35",
+          "sha256": "896405816da60e690ae5d6e1b3afaadba384c149a439ef13a47aaac7f8aa8b74"
+        }
+      },
+      {
+        "event": "hubbert2024-080",
+        "pin": {
+          "file_name": "mms3_fpi_fast_l2_dis-moms_20180628220000_v3.4.0.cdf",
+          "file_size": 2198639,
+          "timetag": "2018-06-28T22:00:00",
+          "modified_date": "2023-10-13T20:47:55",
+          "sha256": "45b03dfd9ea3c0b5eefd25894eab6d2d5059f8453f2f48d864442c2a5e8ea49a",
+          "first_epoch": "2018-06-28T22:00:01.338889000",
+          "last_epoch": "2018-06-28T23:59:56.892891000"
+        },
+        "n_spins": 29,
+        "fgm_pin": {
+          "file_name": "mms3_fgm_srvy_l2_20180628_v5.144.0.cdf",
+          "file_size": 88284061,
+          "timetag": "2018-06-28T00:00:00",
+          "modified_date": "2018-07-29T11:33:35",
+          "sha256": "896405816da60e690ae5d6e1b3afaadba384c149a439ef13a47aaac7f8aa8b74"
+        }
+      }
+    ]
+  },
+  {
+    "probe": "mms3",
+    "day": "2018-06-29",
+    "events": [
+      {
+        "event": "hubbert2024-081",
+        "pin": {
+          "file_name": "mms3_fpi_fast_l2_dis-moms_20180629180000_v3.4.0.cdf",
+          "file_size": 2224373,
+          "timetag": "2018-06-29T18:00:00",
+          "modified_date": "2023-10-13T21:11:50",
+          "sha256": "01429ff93efcb7f67b35acb3ee6f487a10810c9d2388856c158138969882cd42",
+          "first_epoch": "2018-06-29T18:00:00.805035000",
+          "last_epoch": "2018-06-29T19:59:56.357393000"
+        },
+        "n_spins": 29,
+        "fgm_pin": {
+          "file_name": "mms3_fgm_srvy_l2_20180629_v5.144.0.cdf",
+          "file_size": 67353894,
+          "timetag": "2018-06-29T00:00:00",
+          "modified_date": "2018-07-29T11:34:14",
+          "sha256": "26a65dd50a3952dc644fe4b5c7d2165640d41d510416030b450ea530ec273cd6"
+        }
+      }
+    ]
+  },
+  {
+    "probe": "mms3",
+    "day": "2018-07-05",
+    "events": [
+      {
+        "event": "hubbert2024-084",
+        "pin": {
+          "file_name": "mms3_fpi_fast_l2_dis-moms_20180705200000_v3.4.0.cdf",
+          "file_size": 2194629,
+          "timetag": "2018-07-05T20:00:00",
+          "modified_date": "2023-10-14T01:39:21",
+          "sha256": "2f9a596a191e729e4dec28b5b17339bff387c1ea300a07e33b0d26531b36c9ad",
+          "first_epoch": "2018-07-05T20:00:00.999671000",
+          "last_epoch": "2018-07-05T21:59:56.553842000"
+        },
+        "n_spins": 29,
+        "fgm_pin": {
+          "file_name": "mms3_fgm_srvy_l2_20180705_v5.145.0.cdf",
+          "file_size": 72396776,
+          "timetag": "2018-07-05T00:00:00",
+          "modified_date": "2018-08-05T11:34:57",
+          "sha256": "5eec55ae255f9fde3b97f99c3a051d30b8a477ea4c8cddb96316a8c2b02654c7"
+        }
+      }
+    ]
+  }
+]

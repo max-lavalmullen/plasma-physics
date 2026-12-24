@@ -1,0 +1,233 @@
+{
+  "mms2_fpi_fast_l2_dis-momsaux_20180615000000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180615000000_v3.4.0.cdf",
+    "file_size": 9911169,
+    "timetag": "2018-06-15T00:00:00",
+    "modified_date": "2023-10-13T17:35:57",
+    "sha256": "9f62771ff50099cadab537242f5d2aecaee546a512f98803a0d32f1584da6440"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180615200000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180615200000_v3.4.0.cdf",
+    "file_size": 9845028,
+    "timetag": "2018-06-15T20:00:00",
+    "modified_date": "2023-10-13T18:03:51",
+    "sha256": "f7250bf7bae754f5be3369d8378fa5f28cb8211b2143da487d850769183277e2"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180615220000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180615220000_v3.4.0.cdf",
+    "file_size": 9869208,
+    "timetag": "2018-06-15T22:00:00",
+    "modified_date": "2023-10-13T18:11:07",
+    "sha256": "2d6224d5a7312112642311e6f96815fcee99b52b2d11f5b0b5cd6cc02191c410"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180616200000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180616200000_v3.4.0.cdf",
+    "file_size": 9816143,
+    "timetag": "2018-06-16T20:00:00",
+    "modified_date": "2023-10-13T18:49:21",
+    "sha256": "fd233dfcb77cdd72b5744ca66fbd693a05a83c6a154b7f75f838d16278de19cc"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180616220000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180616220000_v3.4.0.cdf",
+    "file_size": 9805524,
+    "timetag": "2018-06-16T22:00:00",
+    "modified_date": "2023-10-13T18:55:53",
+    "sha256": "0c000fa9c27aa6291479727efffae069bff51bca80e5ca1e1da819d24ef32cb3"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180619140000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180619140000_v3.4.0.cdf",
+    "file_size": 9804500,
+    "timetag": "2018-06-19T14:00:00",
+    "modified_date": "2023-10-13T21:04:22",
+    "sha256": "d6301f3f861a92a04c45ec7c7ab06749a72e55d4a856884170ffaf17222d117b"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180619160000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180619160000_v3.4.0.cdf",
+    "file_size": 9771551,
+    "timetag": "2018-06-19T16:00:00",
+    "modified_date": "2023-10-13T21:10:04",
+    "sha256": "f11e18b0a0d2e8c277c12ea697a9d55c0206b0904bcf53263b01b8a81ec058da"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180619180000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180619180000_v3.4.0.cdf",
+    "file_size": 9773006,
+    "timetag": "2018-06-19T18:00:00",
+    "modified_date": "2023-10-13T21:15:45",
+    "sha256": "650a559992ca746664886529dd9454b9fb3c14c8bc8f8aa8f1717c8b20712e6c"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180622140000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180622140000_v3.4.0.cdf",
+    "file_size": 9774139,
+    "timetag": "2018-06-22T14:00:00",
+    "modified_date": "2023-04-05T21:10:04",
+    "sha256": "589b4d74352479fa5c762c80dbc78410fedbef66109b1e26f7a2e2510d0c80c1"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20190701180000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20190701180000_v3.4.0.cdf",
+    "file_size": 9976270,
+    "timetag": "2019-07-01T18:00:00",
+    "modified_date": "2023-09-22T22:40:13",
+    "sha256": "363d0b64cca28c35b9a422091c312b00b07c995b1d01e32179accd1eb1fadc84"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180615000000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180615000000_v3.4.0.cdf",
+    "file_size": 9891197,
+    "timetag": "2018-06-15T00:00:00",
+    "modified_date": "2023-10-13T17:40:48",
+    "sha256": "51055d75e0c1df1f017ddc008209e2e428678a2113db1c68ed3edcd086d5bfce"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180615200000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180615200000_v3.4.0.cdf",
+    "file_size": 9820899,
+    "timetag": "2018-06-15T20:00:00",
+    "modified_date": "2023-10-13T18:10:11",
+    "sha256": "be2b48d2071bfe55504847d393571412080ed2d45e46316830df215d3dc18978"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180615220000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180615220000_v3.4.0.cdf",
+    "file_size": 9843713,
+    "timetag": "2018-06-15T22:00:00",
+    "modified_date": "2023-10-13T18:17:26",
+    "sha256": "70550865bf78157b59cd0b6c897ccdc2e781c2df795b802b02cf584e0cbbe8c8"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180616200000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180616200000_v3.4.0.cdf",
+    "file_size": 9789461,
+    "timetag": "2018-06-16T20:00:00",
+    "modified_date": "2023-10-13T18:55:46",
+    "sha256": "b63035d995385180fe2f24daf1ff0521bdc57edd1370ec2bdce7758e75d4293e"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180616220000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180616220000_v3.4.0.cdf",
+    "file_size": 9776651,
+    "timetag": "2018-06-16T22:00:00",
+    "modified_date": "2023-10-13T19:02:47",
+    "sha256": "48c57a2ac5e6ebc723e0cede0d5dfb76049c635324124b680d3b93b5393c3730"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180619140000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180619140000_v3.4.0.cdf",
+    "file_size": 9778952,
+    "timetag": "2018-06-19T14:00:00",
+    "modified_date": "2023-10-13T21:13:15",
+    "sha256": "65925cffde17b18a9d001ada78251589f4704f9fd2b64e432e3805f946301a0a"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180619160000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180619160000_v3.4.0.cdf",
+    "file_size": 9730352,
+    "timetag": "2018-06-19T16:00:00",
+    "modified_date": "2023-10-13T21:19:04",
+    "sha256": "55ccd45ee45930458868b6651d8dafe3352ad1eedc5442bd1fa26398e20593ff"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180619180000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180619180000_v3.4.0.cdf",
+    "file_size": 9747797,
+    "timetag": "2018-06-19T18:00:00",
+    "modified_date": "2023-10-13T21:24:54",
+    "sha256": "303a755981b6be4e401cb8deb88dbb8868b8f2a434e1e2ea5741387681541796"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180622140000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180622140000_v3.4.0.cdf",
+    "file_size": 9726185,
+    "timetag": "2018-06-22T14:00:00",
+    "modified_date": "2023-04-05T21:12:51",
+    "sha256": "8e6a3e134fce960da1826e75977d3060e3fe81084d68546c32aa9cca003a1d25"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20190701180000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20190701180000_v3.4.0.cdf",
+    "file_size": 9959441,
+    "timetag": "2019-07-01T18:00:00",
+    "modified_date": "2023-09-22T22:41:55",
+    "sha256": "0b99e0b0e59d7bd81d3b8057d198ce78b6544d3cabd55a8a73044f06784c495d"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180627000000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180627000000_v3.4.0.cdf",
+    "file_size": 9794128,
+    "timetag": "2018-06-27T00:00:00",
+    "modified_date": "2023-04-06T00:06:37",
+    "sha256": "75d40b22fbd4ab9eef2a52e3edfbbeea4510ee94c235fed404de58f4fae7962d"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180627020000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180627020000_v3.4.0.cdf",
+    "file_size": 9907811,
+    "timetag": "2018-06-27T02:00:00",
+    "modified_date": "2023-04-06T00:11:16",
+    "sha256": "b73f87544b35ac89387493349419cb34405b24d0bf179a4db3b93435855a92de"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180627000000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180627000000_v3.4.0.cdf",
+    "file_size": 9763201,
+    "timetag": "2018-06-27T00:00:00",
+    "modified_date": "2023-10-13T19:07:34",
+    "sha256": "44566964170e7f35d1c665037481265e0488d2bb29d3b0368a03f937490086cc"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180627020000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180627020000_v3.4.0.cdf",
+    "file_size": 9878847,
+    "timetag": "2018-06-27T02:00:00",
+    "modified_date": "2023-10-13T19:13:30",
+    "sha256": "3c14bf979318d4d80f9773d04d9c7ba69d0a46fb8ec32e46341b6c2c790fe548"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180626180000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180626180000_v3.4.0.cdf",
+    "file_size": 9766315,
+    "timetag": "2018-06-26T18:00:00",
+    "modified_date": "2023-04-05T23:51:57",
+    "sha256": "c14236e22c1426778254c41fc1aa1526ae5cfbc25e4e92b6807041454330ed9a"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180626200000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180626200000_v3.4.0.cdf",
+    "file_size": 9753555,
+    "timetag": "2018-06-26T20:00:00",
+    "modified_date": "2023-04-05T23:56:57",
+    "sha256": "2249b6c90965dfe6199685d0b7cce536454076f9ddf60edd173a4f7a89c9f92c"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180626220000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180626220000_v3.4.0.cdf",
+    "file_size": 9723062,
+    "timetag": "2018-06-26T22:00:00",
+    "modified_date": "2023-04-06T00:02:04",
+    "sha256": "4ff7751ee7f49a7f7ce1de835a1533a58fcc4db594b0ec9413961bb4acdcaa8c"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180626180000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180626180000_v3.4.0.cdf",
+    "file_size": 9756023,
+    "timetag": "2018-06-26T18:00:00",
+    "modified_date": "2023-10-13T18:48:06",
+    "sha256": "0de792b02784e752aec2f084e1e47526fbbfb148d13046d98d43087f8e28235f"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180626200000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180626200000_v3.4.0.cdf",
+    "file_size": 9734369,
+    "timetag": "2018-06-26T20:00:00",
+    "modified_date": "2023-10-13T18:54:33",
+    "sha256": "8c302289e9bad2f23d4275c0548c367780528982f79d3dfee48032eefc7ee5fb"
+  },
+  "mms3_fpi_fast_l2_dis-momsaux_20180626220000_v3.4.0.cdf": {
+    "file_name": "mms3_fpi_fast_l2_dis-momsaux_20180626220000_v3.4.0.cdf",
+    "file_size": 9671970,
+    "timetag": "2018-06-26T22:00:00",
+    "modified_date": "2023-10-13T19:01:25",
+    "sha256": "8ec6cc182412320f93be232d7c72eaab9aeacbaa3cbbdc2a51aa8322998d9764"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180625180000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180625180000_v3.4.0.cdf",
+    "file_size": 9793259,
+    "timetag": "2018-06-25T18:00:00",
+    "modified_date": "2023-04-05T23:21:52",
+    "sha256": "30aba818660e3f586f282306001375b0ed060ee39da7f58e8c2a4838c702f72d"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180625200000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180625200000_v3.4.0.cdf",
+    "file_size": 9790879,
+    "timetag": "2018-06-25T20:00:00",
+    "modified_date": "2023-04-05T23:26:59",
+    "sha256": "cd77ec4cfca6707c8f247831aaf0bea03355888226b365a3dee7cfc2b1ced3d3"
+  },
+  "mms2_fpi_fast_l2_dis-momsaux_20180625220000_v3.4.0.cdf": {
+    "file_name": "mms2_fpi_fast_l2_dis-momsaux_20180625220000_v3.4.0.cdf",
+    "file_size": 9953242,
+    "timetag": "2018-06-25T22:00:00",
+    "modified_date": "2023-04-05T23:32:08",
+    "sha256": "a6829b211f8453430c8adad0c93baa8385b1a2fa2965458d7c4377cef67d7118"
+  }
+}

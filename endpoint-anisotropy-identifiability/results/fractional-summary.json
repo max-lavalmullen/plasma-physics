@@ -1,0 +1,72 @@
+{
+  "counts": {
+    "mean|crossings": 186,
+    "mean|opposite_endpoints": 186,
+    "mean|rows": 3841,
+    "mean|same_endpoints_two_crossings": 0,
+    "official|crossings": 186,
+    "official|opposite_endpoints": 186,
+    "official|rows": 3841,
+    "official|same_endpoints_two_crossings": 0
+  },
+  "rare_double_crossings": [],
+  "receipts": {
+    "mms2_fpi_fast_l2_dis-moms_20180615000000_v3.4.0.cdf.json": "933362b3088d9324bd40ee94d8e6d2fbc88c05e00a43493c448aadb660b51d54",
+    "mms2_fpi_fast_l2_dis-moms_20180615200000_v3.4.0.cdf.json": "cd8391ae8c8fa7781fe76025a323f73dcbe84b20e064007f9a14018ba929c9ae",
+    "mms2_fpi_fast_l2_dis-moms_20180615220000_v3.4.0.cdf.json": "cdbcbe19ceaf789501352e9fab8e72e829d9b03d956e6427c6b7cc5c4198634d",
+    "mms2_fpi_fast_l2_dis-moms_20180616200000_v3.4.0.cdf.json": "55f0b97e0cb2a02d9a968f6938fbd87e31676356acd96e5157cc1f29abd9e19f",
+    "mms2_fpi_fast_l2_dis-moms_20180616220000_v3.4.0.cdf.json": "12f8fea16e27d8492bf1736575f7fccb9c3c843529d0fc063ccab132e89407a4",
+    "mms2_fpi_fast_l2_dis-moms_20180619140000_v3.4.0.cdf.json": "ecc320c1eba841b754b6679b3128c9c613dff8ca6a6b549e1dc6178b3a66be19",
+    "mms2_fpi_fast_l2_dis-moms_20180619160000_v3.4.0.cdf.json": "5083d3f7d98167ea37160470ad3110f222d3c7a60c0203902d1a936a5d2036e2",
+    "mms2_fpi_fast_l2_dis-moms_20180619180000_v3.4.0.cdf.json": "fd7540c67e82b21ec8606d79d081ff94ac88d6a4afa7367e3a46dc57906ab33d",
+    "mms2_fpi_fast_l2_dis-moms_20180622140000_v3.4.0.cdf.json": "99d77eca4b40ca96218c3116633429f66c8b677edebb2ef7efb43c0e118f3fc4",
+    "mms2_fpi_fast_l2_dis-moms_20180625180000_v3.4.0.cdf.json": "4fbd8d114c3e4020b2d42325cf0126ea4b40987d172a552f6f310e5c025bf16d",
+    "mms2_fpi_fast_l2_dis-moms_20180625200000_v3.4.0.cdf.json": "e7a35bbe4024fe20ad43cd7d73b578a081d66d038777ba92c195e2d7f577809d",
+    "mms2_fpi_fast_l2_dis-moms_20180625220000_v3.4.0.cdf.json": "4b3a6b36e8a71fbf7f2a1c0c0b40d353cf39aaac6df4108575600ca33f29b105",
+    "mms2_fpi_fast_l2_dis-moms_20180626180000_v3.4.0.cdf.json": "a2b33b1952330cc05bf33078e32ad1f2d9803ad66eaa7e563531f34f9d574c55",
+    "mms2_fpi_fast_l2_dis-moms_20180626200000_v3.4.0.cdf.json": "a652fca27c69bcff89a52dc40a1fe8801fa4df153842855fbf1df008bd1352dd",
+    "mms2_fpi_fast_l2_dis-moms_20180626220000_v3.4.0.cdf.json": "3bb60eb6e8ca0bd895e178fd2494ffd49dd3d8c79bcf9315e9998bb47ef86b88",
+    "mms2_fpi_fast_l2_dis-moms_20180627000000_v3.4.0.cdf.json": "bf02c9c6f0aca0fc238a7d06b0fba58d4df7d9ca9d13b04962da071911c708de",
+    "mms2_fpi_fast_l2_dis-moms_20180627020000_v3.4.0.cdf.json": "82f7917c125e083c0424fd5ce868a43a6bf99eecc4c4880819b55d155f681539",
+    "mms2_fpi_fast_l2_dis-moms_20190701180000_v3.4.0.cdf.json": "dd84c78a0b4adf89885684d1e5b67655a287580e106f8cddefbf669e3253c670",
+    "mms3_fpi_fast_l2_dis-moms_20180615000000_v3.4.0.cdf.json": "e4cba4ebf8dfbf4bb71a19590adf439851bce131e074206a50e28f77d77a43fc",
+    "mms3_fpi_fast_l2_dis-moms_20180615200000_v3.4.0.cdf.json": "e17025bf8dfc26ea18cde69afd61219d01097670da18ce38d073b32bce0f19f7",
+    "mms3_fpi_fast_l2_dis-moms_20180615220000_v3.4.0.cdf.json": "4c337998e91bc02e4ecc55b0b22d9974681d60167918425d86a037030efdfda0",
+    "mms3_fpi_fast_l2_dis-moms_20180616200000_v3.4.0.cdf.json": "a928fa75cc34eabbd14c07e5a7cc12a08139b8b79584d6e0f0a7226b7aea0649",
+    "mms3_fpi_fast_l2_dis-moms_20180616220000_v3.4.0.cdf.json": "2061ab86dd5134a3dd52797475e8598280074d6a32e0dcf9c241baaf58003f96",
+    "mms3_fpi_fast_l2_dis-moms_20180619140000_v3.4.0.cdf.json": "25b39b29ae9b719931ef9550a586681e134114724d35131de101e82712a38825",
+    "mms3_fpi_fast_l2_dis-moms_20180619160000_v3.4.0.cdf.json": "b53f4c868ead89724a9adc4a1d11bc785cfdf8c201d3c004c4eeb13a0409b1b8",
+    "mms3_fpi_fast_l2_dis-moms_20180619180000_v3.4.0.cdf.json": "dd631f29642f1db6f2dffb4b209b273c323246690b2c03e33c298990fd4a00bb",
+    "mms3_fpi_fast_l2_dis-moms_20180622140000_v3.4.0.cdf.json": "a3624fa086a86e39549837c9f57d9e54ce236db6c73cb692bec1de8859263979",
+    "mms3_fpi_fast_l2_dis-moms_20180626180000_v3.4.0.cdf.json": "9eccb70abe95cbc61ee8f588cc42f19d64b684f8846e132f472def1584107fb7",
+    "mms3_fpi_fast_l2_dis-moms_20180626200000_v3.4.0.cdf.json": "6bf30182b108b4e710f2faabfaab8b8011e06958190f457796d7a9088fb66e0a",
+    "mms3_fpi_fast_l2_dis-moms_20180626220000_v3.4.0.cdf.json": "e6136e89247b27fa490eaa4d1f497a95a5cfc80466093cb1e999c229c757a5e1",
+    "mms3_fpi_fast_l2_dis-moms_20180627000000_v3.4.0.cdf.json": "28cadbb6d5bb45282670f5f495fc70d57c9bd59195da03434f48c93abfe1da6d",
+    "mms3_fpi_fast_l2_dis-moms_20180627020000_v3.4.0.cdf.json": "6ef7c751b1c2531f64e155c930b6304fdad2081ed724297c4c2dc6d68042e53e",
+    "mms3_fpi_fast_l2_dis-moms_20190701180000_v3.4.0.cdf.json": "0a63d8cd3fabd1de97d8054fd13ae4c2cb044a852b1af153edb5a5dd9d40b9f3"
+  },
+  "removal_fraction_quantiles": {
+    "mean": [
+      0.01303487352068089,
+      0.017939897758084557,
+      0.06231937656245634,
+      0.350534006712671,
+      0.6153247978219127,
+      0.8107795831537885,
+      0.9369177088869023,
+      0.9814694842395284,
+      0.9994895434165727
+    ],
+    "official": [
+      0.004035415544237253,
+      0.00752102883176633,
+      0.059117227889892376,
+      0.3344785310133034,
+      0.6093106127347454,
+      0.7880370799901613,
+      0.9470062133444515,
+      0.9826321235805977,
+      0.9907944193677594
+    ]
+  }
+}
